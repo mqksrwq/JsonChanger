@@ -1,0 +1,18 @@
+{
+  "general": {
+    "imei": "355708092026060",
+    "mode": 0,
+    "status": "Норма",
+    "type": 19,
+    "version": "1.1"
+  },
+  "net": {
+    "cell_id": "****",
+    "registration": 0,
+    "rsrp": 18467,
+    "rsrq": 6334,
+    "rssi": 41,
+    "sinr": 26500
+  },
+  "sim": { "imsi": "355708092026060", "status": 0 }
+}
